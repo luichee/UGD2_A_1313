@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div id="page-home" class="page active">
+    <div class="layout">
+      <div class="left-panel">
+        <div class="nav-logo"><i class="fas fa-home"></i></div>
+        <div class="hero-text">
+          <p class="greeting">Hi, I am</p>
+          <h1 class="hero-name">Antonius Dika<br>Prasetya</h1>
+          <p class="hero-role">Mahasiswa</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/antonius_dikaa/"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/luichee"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-panel">
+        <nav class="navbar">
+          <a href="#" onclick="showPage('page-about')">About me</a>
+          <a href="#" onclick="showPage('page-skills')">Skills</a>
+          <a href="#" onclick="showPage('page-portfolio')">Portfolio</a>
+          <a href="#" onclick="showPage('page-contact')" class="btn-contact">CONTACT ME</a>
+        </nav>
+        <div class="hero-image"> 
+          <img src="Foto.jpeg"  alt="Profile Photo"/>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="page-about" class="page">
+    <div class="layout">
+      <div class="left-panel">
+        <div class="nav-logo" onclick="showPage('page-home')" style="cursor:pointer"><i class="fas fa-home"></i></div>
+        <div class="section-label">
+          <h2 class="section-title">About Me</h2>
+          <p>Pria yang independen, bertanggung jawab, dan berkomitmen untuk terus berkembang dalam karier maupun kehidupan pribadi.</p>
+        </div>
+      </div>
+      <div class="right-panel">
+        <nav class="navbar">
+          <a href="#" onclick="showPage('page-about')" class="active">About me</a>
+          <a href="#" onclick="showPage('page-skills')">Skills</a>
+          <a href="#" onclick="showPage('page-portfolio')">Portfolio</a>
+          <a href="#" onclick="showPage('page-contact')" class="btn-contact">CONTACT ME</a>
+        </nav>
+        <div class="about-content">
+          <h2 class="content-title">WHO AM I?</h2>
+          <p>Saya suka membangun UI yang clean, membuat komponen reusable, dan memastikan website nyaman digunakan di mobile maupun desktop. Saya juga terbiasa slicing design dari Figma menjadi HTML/CSS.</p>
+          <p><strong>Alamat:</strong> Indonesia</p>
+          <p><strong>Email:</strong> someone@example.com</p>
+          <p><strong>Freelance:</strong> Available</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="page-skills" class="page">
+    <div class="layout">
+      <div class="left-panel">
+        <div class="nav-logo" onclick="showPage('page-home')" style="cursor:pointer"><i class="fas fa-home"></i></div>
+        <div class="section-label">
+          <h2 class="section-title">Skills</h2>
+          <p>Didukung oleh penguasaan berbagai skill yang relevan, saya mampu bekerja secara terstruktur, cepat beradaptasi, dan memberikan hasil optimal.</p>
+        </div>
+      </div>
+      <div class="right-panel">
+        <nav class="navbar">
+          <a href="#" onclick="showPage('page-about')">About me</a>
+          <a href="#" onclick="showPage('page-skills')" class="active">Skills</a>
+          <a href="#" onclick="showPage('page-portfolio')">Portfolio</a>
+          <a href="#" onclick="showPage('page-contact')" class="btn-contact">CONTACT ME</a>
+        </nav>
+        <div class="skills-content">
+          <h2 class="content-title">USING NOW</h2>
+          <div class="skill-grid">
+            <div class="skill-item"><i class="fab fa-figma"></i><span>Figma</span></div>
+            <div class="skill-item"><i class="fas fa-paint-brush"></i><span>Canva</span></div>
+            <div class="skill-item"><i class="fab fa-js-square"></i><span>JAVASCRIPT</span></div>
+            <div class="skill-item"><i class="fab fa-react"></i><span>REACT</span></div>
+            <div class="skill-item"><i class="fab fa-git-alt"></i><span>GIT</span></div>
+            <div class="skill-item"><i class="fab fa-bootstrap"></i><span>BOOTSTRAP</span></div>
+            <div class="skill-item"><i class="fab fa-sass"></i><span>SASS</span></div>
+          </div>
+          <h2 class="content-title" style="margin-top:20px">LEARNING</h2>
+          <div class="skill-grid">
+            <div class="skill-item"><i class="fas fa-code"></i><span>TYPESCRIPT</span></div>
+            <div class="skill-item"><i class="fab fa-node-js"></i><span>NODE.JS</span></div>
+            <div class="skill-item"><i class="fas fa-database"></i><span>MYSQL</span></div>
+            <div class="skill-item"><i class="fas fa-leaf"></i><span>MONGODB</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-portfolio" class="page">
+    <div class="layout">
+      <div class="left-panel">
+        <div class="nav-logo" onclick="showPage('page-home')" style="cursor:pointer"><i class="fas fa-home"></i></div>
+        <div class="section-label">
+          <h2 class="section-title">Portfolio</h2>
+          <p>Berbagai project yang telah saya selesaikan, menampilkan proses, kualitas kerja, serta komitmen saya dalam memberikan hasil yang maksimal.</p>
+        </div>
+      </div>
+      <div class="right-panel">
+        <nav class="navbar">
+          <a href="#" onclick="showPage('page-about')">About me</a>
+          <a href="#" onclick="showPage('page-skills')">Skills</a>
+          <a href="#" onclick="showPage('page-portfolio')" class="active">Portfolio</a>
+          <a href="#" onclick="showPage('page-contact')" class="btn-contact">CONTACT ME</a>
+        </nav>
+        <div class="portfolio-content">
+          <h2 class="content-title">PROJECTS</h2>
+          <div class="project-grid">
+            <div class="project-card">
+              <div class="project-img"></div>
+              <h4>cek</h4>
+              <p>Website landing page responsif untuk brand / produk.</p>
+              <div class="project-btns">
+                <a href="https://www.youtube.com/" class="btn-live">LIVE</a>
+                <a href="https://www.youtube.com/" class="btn-code">CODE</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <div class="project-img"></div>
+              <h4>apaaja</h4>
+              <p>Dashboard dengan tabel, filter, dan UI komponen.</p>
+              <div class="project-btns">
+                <a href="https://www.youtube.com/" class="btn-live">LIVE</a>
+                <a href="https://www.youtube.com/" class="btn-code">CODE</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <div class="project-img"></div>
+              <h4>dicoba</h4>
+              <p>Website portfolio dengan section about & skills.</p>
+              <div class="project-btns">
+                <a href="https://www.youtube.com/" class="btn-live">LIVE</a>
+                <a href="https://www.youtube.com/" class="btn-code">CODE</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <div class="project-img"></div>
+              <h4>apaya</h4>
+              <p>Aplikasi kecil (to-do / notes) berbasis JavaScript.</p>
+              <div class="project-btns">
+                <a href="https://www.youtube.com/" class="btn-live">LIVE</a>
+                <a href="https://www.youtube.com/" class="btn-code">CODE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="page-contact" class="page">
+    <div class="layout">
+      <div class="left-panel">
+        <div class="nav-logo" onclick="showPage('page-home')" style="cursor:pointer"><i class="fas fa-home"></i></div>
+        <div class="section-label">
+          <h2 class="section-title">Contact Me</h2>
+          <p>Silakan isi form di sebelah kanan untuk menghubungi saya. Saya akan membalas pesan Anda secepat mungkin.</p>
+        </div>
+      </div>
+      <div class="right-panel">
+        <nav class="navbar">
+          <a href="#" onclick="showPage('page-about')">About me</a>
+          <a href="#" onclick="showPage('page-skills')">Skills</a>
+          <a href="#" onclick="showPage('page-portfolio')">Portfolio</a>
+          <a href="#" onclick="showPage('page-contact')" class="btn-contact">CONTACT ME</a>
+        </nav>
+        <div class="contact-content">
+          <h2 class="content-title">SEND MESSAGE</h2>
+          <div class="contact-form">
+            <input type="text" placeholder="Enter your name*" />
+            <input type="email" placeholder="Enter your email*" />
+            <input type="tel" placeholder="Phone number" />
+            <textarea placeholder="Your message*" rows="4"></textarea>
+            <button type="button">SUBMIT</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
